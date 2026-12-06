@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms boston_quadruped_teleop_reentrancy_blocked
+#print axioms boston_quadruped_teleop_underpaid_rejected
+#print axioms boston_quadruped_teleop_zero_owner_rejected
+#print axioms boston_quadruped_teleop_mint_preserves_cap
+#print axioms boston_quadruped_teleop_mint_conserves_supply_diff
+end LeanVerify
